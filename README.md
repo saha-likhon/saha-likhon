@@ -26,7 +26,7 @@ Tap the card to download the APK · [Repository](https://github.com/encorebd26-c
 
 ## 🚧 Coming Soon
 
-<img src="assets/app-vexon-keyboard.png" alt="VEXON KEYBOARD — Bengali & English keyboard with Avro + Jatiyo, in development" width="100%" />
+More VEXON apps coming soon.
 
 ## 🛠️ Build Stack
 

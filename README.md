@@ -8,7 +8,7 @@
 [![Facebook](https://img.shields.io/badge/FACEBOOK-0A0A0C?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/profile.php?id=61596651281388)
 [![Instagram](https://img.shields.io/badge/INSTAGRAM-0A0A0C?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/saha006)
 [![LinkedIn](https://img.shields.io/badge/LINKEDIN-0A0A0C?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rakesh-saha-likhon-8a9232452)
-[![All Releases](https://img.shields.io/badge/ALL%20RELEASES-D0021A?style=for-the-badge&logo=github&logoColor=white)](https://github.com/encorebd26-ctrl/VEXON-MUSIC/releases)
+[![All Releases](https://img.shields.io/badge/ALL%20RELEASES-D0021A?style=for-the-badge&logo=github&logoColor=white)](https://github.com/saha-likhon/VEXON-MUSIC/releases)
 
 </div>
 
@@ -18,15 +18,17 @@ I'm **Rakesh Saha Likhon**, an HSC student from **Bangladesh**. I build clean, u
 
 ## 📱 My Apps
 
-<a href="https://github.com/encorebd26-ctrl/VEXON-MUSIC/releases/download/v3.0.2/VexonMusic.apk">
+<a href="https://github.com/saha-likhon/VEXON-MUSIC/releases/download/v3.0.2/VexonMusic.apk">
   <img src="assets/app-vexon-music.png" alt="VEXON MUSIC v3.0.2 — ad-free offline music player. Tap to download APK" width="100%" />
 </a>
 
-Tap the card to download the APK · [Repository](https://github.com/encorebd26-ctrl/VEXON-MUSIC) · [All releases](https://github.com/encorebd26-ctrl/VEXON-MUSIC/releases)
+Tap the card to download the APK · [Repository](https://github.com/saha-likhon/VEXON-MUSIC) · [All releases](https://github.com/saha-likhon/VEXON-MUSIC/releases)
 
-## 🚧 Coming Soon
+<a href="https://github.com/saha-likhon/Nokshi-Keyboard/releases/download/v1.0.2/NokshiKeyboard-v1.0.2.apk">
+  <img src="https://raw.githubusercontent.com/saha-likhon/Nokshi-Keyboard/main/assets/banner.png" alt="Nokshi Keyboard v1.0.2 — free, ad-free Bangla keyboard" width="100%" />
+</a>
 
-More VEXON apps coming soon.
+Tap the card to download the APK · [Repository](https://github.com/saha-likhon/Nokshi-Keyboard) · [All releases](https://github.com/saha-likhon/Nokshi-Keyboard/releases)
 
 ## 🛠️ Build Stack
 

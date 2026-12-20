@@ -8,7 +8,7 @@ I build simple, fast and ad-free apps for Android and the web.
 
 [![GitHub](https://img.shields.io/badge/GitHub-saha--likhon-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/saha-likhon)
 [![Email](https://img.shields.io/badge/Email-sahalikhon.official%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sahalikhon.official@gmail.com)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white)](https://sahalikhon.bro69.workers.dev)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white)](https://sahalikhon.is-a.dev/)
 
 </div>
 
@@ -20,7 +20,7 @@ I am a web and Android app developer from Bangladesh. I create practical, clean 
 
 - **Currently building:** Nokshi Keyboard, Nabbo and VEXON MUSIC
 - **Focus:** Android apps, web experiences, Bangla language tools and clean user interfaces
-- **Portfolio:** [sahalikhon.bro69.workers.dev](https://sahalikhon.bro69.workers.dev)
+- **Portfolio:** [sahalikhon.is-a.dev](https://sahalikhon.is-a.dev/)
 - **Email:** [sahalikhon.official@gmail.com](mailto:sahalikhon.official@gmail.com)
 
 ## Tech Stack
@@ -63,7 +63,7 @@ I am a web and Android app developer from Bangladesh. I create practical, clean 
 [![Email](https://img.shields.io/badge/Email-sahalikhon.official%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sahalikhon.official@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-rakesh--saha--likhon--8a9232452-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rakesh-saha-likhon-8a9232452)
 [![Facebook](https://img.shields.io/badge/Facebook-Rakesh%20Saha%20Likhon-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/profile.php?id=61597809567739)
-[![Portfolio](https://img.shields.io/badge/Portfolio-sahalikhon.bro69.workers.dev-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white)](https://sahalikhon.bro69.workers.dev)
+[![Portfolio](https://img.shields.io/badge/Portfolio-sahalikhon.is-a.dev-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white)](https://sahalikhon.is-a.dev/)
 
 </div>
 

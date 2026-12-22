@@ -45,7 +45,7 @@ I am a web and Android app developer from Bangladesh. I create practical, clean 
 | Project | Version | Description | Links |
 | --- | --- | --- | --- |
 | **Nokshi Keyboard** | v4.0.5 | Free Bangla keyboard for Android with Avro phonetic, Jatiya, Probhat and Gboard বাংলা layouts, Banglish, emoji, GIFs and themes. No ads. | [Repository](https://github.com/saha-likhon/Nokshi-Keyboard) · [Download](https://github.com/saha-likhon/Nokshi-Keyboard/releases/tag/v4.0.5) · [Website](https://getnokshi.asf.run/) · [Telegram](https://t.me/nokshikeyboard) |
-| **Nabbo** | v0.2.2 Beta | Simple, fast video and audio downloader for Android. Paste a link, pick a quality and download. | [Repository](https://github.com/saha-likhon/Nabbo) · [Download](https://github.com/saha-likhon/Nabbo/releases/tag/v0.2.2-beta) · [Website](https://getnabbo.asf.run/) · [Telegram](https://t.me/nabdownloader_bot) |
+| **Nabbo** | v0.2.3 Beta | Simple, fast video and audio downloader for Android. Paste a link, pick a quality and download. | [Repository](https://github.com/saha-likhon/Nabbo) · [Download](https://github.com/saha-likhon/Nabbo/releases/tag/v0.2.2-beta) · [Website](https://getnabbo.asf.run/) · [Telegram](https://t.me/nabdownloader_bot) |
 | **VEXON MUSIC** | v3.0.3 | Free offline music player for Android with an equaliser, lyrics, playlists and a Bangla interface. No ads, no account. | [Repository](https://github.com/saha-likhon/VEXON-MUSIC) · [Download](https://github.com/saha-likhon/VEXON-MUSIC/releases/download/v3.0.3/VexonMusic.apk) · [Website](https://saha-likhon.github.io/VEXON-MUSIC/) · [Telegram](https://t.me/vexonmusicapp) |
 
 ## GitHub Stats

@@ -62,8 +62,8 @@ I am a web and Android app developer from Bangladesh. I create practical, clean 
 
 [![Email](https://img.shields.io/badge/Email-sahalikhon.official%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sahalikhon.official@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-rakesh--saha--likhon--8a9232452-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rakesh-saha-likhon-8a9232452)
-[![Facebook](https://img.shields.io/badge/Facebook-Rakesh%20Saha%20Likhon-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/profile.php?id=61597809567739)
-[![Portfolio](https://img.shields.io/badge/Portfolio-sahalikhon.is-a.dev-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white)](https://sahalikhon.is-a.dev/)
+[![Facebook](https://img.shields.io/badge/Facebook-RAKESH%20SAHA%20LIKHON-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/likhon62708)
+[![Portfolio](https://img.shields.io/badge/Portfolio-sahalikhon.is--a.dev-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white)](https://sahalikhon.is-a.dev/)
 
 </div>
 

@@ -1,69 +1,124 @@
 <div align="center">
 
-# Rakesh Saha Likhon
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:1a1a2e&height=220&section=header&text=Rakesh%20Saha%20Likhon&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Student%20%E2%80%A2%20Aspiring%20App%20and%20Web%20Developer%20%E2%80%A2%20AI%20%26%20Technology%20Enthusiast&descAlignY=58&descSize=16&descColor=aaaaaa&animation=fadeIn" width="100%" alt="Rakesh Saha Likhon" />
 
-**Web and Android app developer** · Bangladesh
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1200&color=FFFFFF&background=00000000&center=true&vCenter=true&width=680&lines=Building+free+apps+people+actually+need.;Bangla+typing%2C+without+the+ads.;Student+from+Sherpur%2C+Bangladesh.;Open+source%2C+no+account%2C+no+tracking." alt="Typing tagline" />
 
-I build simple, fast and ad-free apps for Android and the web.
+<img src="https://komarev.com/ghpvc/?username=saha-likhon&label=Profile%20Views&color=000000&style=flat-square&labelColor=000000" alt="Profile Views" />
 
-[![GitHub](https://img.shields.io/badge/GitHub-saha--likhon-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/saha-likhon)
-[![Email](https://img.shields.io/badge/Email-sahalikhon.official%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sahalikhon.official@gmail.com)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white)](https://sahalikhon.is-a.dev/)
+</div>
+
+| 🔭 **Currently** Solving real problems with small, free apps | 🌱 **Learning** Android · Kotlin · Web | 🤝 **Open To** App ideas · Feedback · Collaboration |
+| --- | --- | --- |
+| 🎓 **Studies** Class 12, Science · HSC 2027 | 📍 **Based In** Sherpur, Bangladesh | 🌐 **Portfolio** [sahalikhon.is-a.dev](https://sahalikhon.is-a.dev) |
+
+---
+
+# 🔨 Building Now
+
+| Project | What it is | Status |
+| --- | --- | --- |
+| **[Nokshi Keyboard](https://github.com/saha-likhon/Nokshi-Keyboard)** | Free Bangla keyboard — Avro phonetic, Jatiya, Probhat, Gboard বাংলা layouts, Banglish, glide typing, 160 themes, GIFs. No ads. | ✅ v4.1.0 live |
+| **[Nabbo](https://github.com/saha-likhon/Nabbo)** | Video and audio downloader — paste a link, pick a quality, download. 1,000+ websites, up to 2160p. | ✅ v0.2.4 Beta live |
+| **[VEXON MUSIC](https://github.com/saha-likhon/VEXON-MUSIC)** | Offline music player — playlists, lyrics, A–B loop, bookmarks, offline radio. No ads, no account. | ✅ v3.0.4 live |
+| **[Docpopo](https://docpopo.asf.run)** | 64 free browser tools — PDF, image, text and more. Files never leave your device. | ✅ Live |
+
+All of them are free and open source. No ads, no account, no tracking.
+
+---
+
+# 🛠️ Tech Stack
+
+**Languages**
+
+![Kotlin](https://img.shields.io/badge/Kotlin-000000?style=flat-square&logo=kotlin&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-000000?style=flat-square&logo=javascript&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-000000?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-000000?style=flat-square&logo=css3&logoColor=white)
+
+**Android & Web**
+
+![Android](https://img.shields.io/badge/Android-000000?style=flat-square&logo=android&logoColor=white)
+![Jetpack Compose](https://img.shields.io/badge/Jetpack%20Compose-000000?style=flat-square&logo=jetpackcompose&logoColor=white)
+![Gradle](https://img.shields.io/badge/Gradle-000000?style=flat-square&logo=gradle&logoColor=white)
+![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-000000?style=flat-square&logo=githubpages&logoColor=white)
+
+**Tools**
+
+![Git](https://img.shields.io/badge/Git-000000?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-000000?style=flat-square&logo=github&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-000000?style=flat-square&logo=githubactions&logoColor=white)
+![Figma](https://img.shields.io/badge/Figma-000000?style=flat-square&logo=figma&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-000000?style=flat-square&logo=supabase&logoColor=white)
+
+---
+
+# 📦 Featured Projects
+
+<div align="center">
+
+<a href="https://github.com/saha-likhon/Nokshi-Keyboard"><img src="https://github-readme-stats.vercel.app/api/pin/?username=saha-likhon&repo=Nokshi-Keyboard&theme=github_dark&hide_border=true&bg_color=000000&title_color=ffffff&text_color=888888&icon_color=ffffff" alt="Nokshi Keyboard" /></a>
+<a href="https://github.com/saha-likhon/Nabbo"><img src="https://github-readme-stats.vercel.app/api/pin/?username=saha-likhon&repo=Nabbo&theme=github_dark&hide_border=true&bg_color=000000&title_color=ffffff&text_color=888888&icon_color=ffffff" alt="Nabbo" /></a>
+<a href="https://github.com/saha-likhon/VEXON-MUSIC"><img src="https://github-readme-stats.vercel.app/api/pin/?username=saha-likhon&repo=VEXON-MUSIC&theme=github_dark&hide_border=true&bg_color=000000&title_color=ffffff&text_color=888888&icon_color=ffffff" alt="VEXON MUSIC" /></a>
 
 </div>
 
 ---
 
-## About
-
-I am a web and Android app developer from Bangladesh. I create practical, clean and ad-free software — from Bangla typing tools and media utilities to modern websites and portfolio experiences.
-
-- **Currently building:** Nokshi Keyboard, Nabbo and VEXON MUSIC
-- **Focus:** Android apps, web experiences, Bangla language tools and clean user interfaces
-- **Portfolio:** [sahalikhon.is-a.dev](https://sahalikhon.is-a.dev/)
-- **Email:** [sahalikhon.official@gmail.com](mailto:sahalikhon.official@gmail.com)
-
-## Tech Stack
+# 📊 GitHub Stats
 
 <div align="center">
 
-![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)
-![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
-![Gradle](https://img.shields.io/badge/Gradle-02303A?style=for-the-badge&logo=gradle&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+<img src="https://github-readme-stats.vercel.app/api?username=saha-likhon&show_icons=true&theme=github_dark&hide_border=true&bg_color=000000&title_color=ffffff&icon_color=ffffff&text_color=888888&count_private=true" alt="GitHub Stats" />
+<img src="https://streak-stats.demolab.com/?user=saha-likhon&theme=dark&background=000000&border=1a1a1a&stroke=888888&ring=ffffff&fire=aaaaaa&currStreakLabel=ffffff&sideLabels=888888&dates=888888&currStreakNum=ffffff&sideNums=ffffff" alt="Streak Stats" />
 
 </div>
 
-## Featured Projects
-
-| Project | Version | Description | Links |
-| --- | --- | --- | --- |
-| **Nokshi Keyboard** | v4.0.5 | Free Bangla keyboard for Android with Avro phonetic, Jatiya, Probhat and Gboard বাংলা layouts, Banglish, emoji, GIFs and themes. No ads. | [Repository](https://github.com/saha-likhon/Nokshi-Keyboard) · [Download](https://github.com/saha-likhon/Nokshi-Keyboard/releases/tag/v4.0.5) · [Website](https://getnokshi.asf.run/) · [Telegram](https://t.me/nokshikeyboard) |
-| **Nabbo** | v0.2.3 Beta | Simple, fast video and audio downloader for Android. Paste a link, pick a quality and download. | [Repository](https://github.com/saha-likhon/Nabbo) · [Download](https://github.com/saha-likhon/Nabbo/releases/tag/v0.2.3-beta) · [Website](https://getnabbo.asf.run/) · [Telegram](https://t.me/nabdownloader_bot) |
-| **VEXON MUSIC** | v3.0.3 | Free offline music player for Android with an equaliser, lyrics, playlists and a Bangla interface. No ads, no account. | [Repository](https://github.com/saha-likhon/VEXON-MUSIC) · [Download](https://github.com/saha-likhon/VEXON-MUSIC/releases/download/v3.0.3/VexonMusic.apk) · [Website](https://saha-likhon.github.io/VEXON-MUSIC/) · [Telegram](https://t.me/vexonmusicapp) |
-
-## GitHub Stats
+# 💬 Top Languages
 
 <div align="center">
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=saha-likhon&show_icons=true&theme=tokyonight&hide_border=true)
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=saha-likhon&layout=compact&theme=github_dark&hide_border=true&bg_color=000000&title_color=ffffff&text_color=888888&langs_count=10" alt="Top Languages" />
 
 </div>
 
-## Connect
+# 📈 Contribution Graph
 
 <div align="center">
 
-[![Email](https://img.shields.io/badge/Email-sahalikhon.official%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sahalikhon.official@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-rakesh--saha--likhon--8a9232452-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rakesh-saha-likhon-8a9232452)
-[![Facebook](https://img.shields.io/badge/Facebook-RAKESH%20SAHA%20LIKHON-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/likhon62708)
-[![Portfolio](https://img.shields.io/badge/Portfolio-sahalikhon.is--a.dev-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white)](https://sahalikhon.is-a.dev/)
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=saha-likhon&bg_color=000000&color=ffffff&line=888888&point=ffffff&area=true&area_color=1a1a1a&hide_border=true" alt="Activity Graph" width="100%" />
+
+</div>
+
+# 🏆 Trophies
+
+<div align="center">
+
+<img src="https://github-profile-trophy.vercel.app/?username=saha-likhon&theme=darkhub&no-bg=true&no-frame=true&row=1&column=7&margin-w=8" alt="GitHub Trophies" />
+
+</div>
+
+# 🐍 Contribution Snake
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/saha-likhon/saha-likhon/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake" />
+
+</div>
+
+---
+
+# 🔗 Connect
+
+<div align="center">
+
+<a href="https://sahalikhon.is-a.dev"><img src="https://img.shields.io/badge/Portfolio-000000?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+<a href="https://www.linkedin.com/in/rakesh-saha-likhon-8a9232452"><img src="https://img.shields.io/badge/LinkedIn-000000?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="mailto:sahalikhon.official@gmail.com"><img src="https://img.shields.io/badge/Email-000000?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
+<a href="https://getnokshi.asf.run"><img src="https://img.shields.io/badge/Nokshi%20Keyboard-000000?style=flat-square&logo=android&logoColor=white" alt="Nokshi Keyboard" /></a>
+<a href="https://getnabbo.asf.run"><img src="https://img.shields.io/badge/Nabbo-000000?style=flat-square&logo=android&logoColor=white" alt="Nabbo" /></a>
+<a href="https://vexonmusic.asf.run"><img src="https://img.shields.io/badge/VEXON%20MUSIC-000000?style=flat-square&logo=android&logoColor=white" alt="VEXON MUSIC" /></a>
 
 </div>
 
@@ -71,6 +126,8 @@ I am a web and Android app developer from Bangladesh. I create practical, clean 
 
 <div align="center">
 
-Based in Bangladesh · Building web and Android apps, without the ads.
+*⭐ From [saha-likhon](https://github.com/saha-likhon) · Sherpur, Bangladesh*
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1a2e,100:0d1117&height=100&section=footer" width="100%" alt="" />
 
 </div>

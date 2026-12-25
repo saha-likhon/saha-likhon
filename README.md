@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:1a1a2e&height=220&section=header&text=Rakesh%20Saha%20Likhon&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Student%20%E2%80%A2%20Aspiring%20App%20and%20Web%20Developer%20%E2%80%A2%20AI%20%26%20Technology%20Enthusiast&descAlignY=58&descSize=16&descColor=aaaaaa&animation=fadeIn" width="100%" alt="Rakesh Saha Likhon" />
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1200&color=FFFFFF&background=00000000&center=true&vCenter=true&width=680&lines=Building+free+apps+people+actually+need.;Bangla+typing%2C+without+the+ads.;Student+from+Sherpur%2C+Bangladesh.;Open+source%2C+no+account%2C+no+tracking." alt="Typing tagline" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1200&color=2F81F7&background=00000000&center=true&vCenter=true&width=680&lines=Building+free+apps+people+actually+need.;Bangla+typing%2C+without+the+ads.;Student+from+Sherpur%2C+Bangladesh.;Open+source%2C+no+account%2C+no+tracking." alt="Typing tagline" />
 
 <img src="https://komarev.com/ghpvc/?username=saha-likhon&label=Profile%20Views&color=000000&style=flat-square&labelColor=000000" alt="Profile Views" />
 

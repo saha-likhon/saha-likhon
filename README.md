@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:1a1a2e&height=220&section=header&text=Rakesh%20Saha%20Likhon&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Student%20%E2%80%A2%20Aspiring%20App%20and%20Web%20Developer%20%E2%80%A2%20AI%20%26%20Technology%20Enthusiast&descAlignY=58&descSize=16&descColor=aaaaaa&animation=fadeIn" width="100%" alt="Rakesh Saha Likhon" />
+<img src="https://raw.githubusercontent.com/saha-likhon/saha-likhon/main/assets/banner.svg" width="100%" alt="Rakesh Saha Likhon" />
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1200&color=2F81F7&background=00000000&center=true&vCenter=true&width=680&lines=Building+free+apps+people+actually+need.;Bangla+typing%2C+without+the+ads.;Student+from+Sherpur%2C+Bangladesh.;Open+source%2C+no+account%2C+no+tracking." alt="Typing tagline" />
 
@@ -58,9 +58,9 @@ All of them are free and open source. No ads, no account, no tracking.
 
 <div align="center">
 
-<a href="https://github.com/saha-likhon/Nokshi-Keyboard"><img src="https://github-readme-stats.vercel.app/api/pin/?username=saha-likhon&repo=Nokshi-Keyboard&theme=github_dark&hide_border=true&bg_color=000000&title_color=ffffff&text_color=888888&icon_color=ffffff" alt="Nokshi Keyboard" /></a>
-<a href="https://github.com/saha-likhon/Nabbo"><img src="https://github-readme-stats.vercel.app/api/pin/?username=saha-likhon&repo=Nabbo&theme=github_dark&hide_border=true&bg_color=000000&title_color=ffffff&text_color=888888&icon_color=ffffff" alt="Nabbo" /></a>
-<a href="https://github.com/saha-likhon/VEXON-MUSIC"><img src="https://github-readme-stats.vercel.app/api/pin/?username=saha-likhon&repo=VEXON-MUSIC&theme=github_dark&hide_border=true&bg_color=000000&title_color=ffffff&text_color=888888&icon_color=ffffff" alt="VEXON MUSIC" /></a>
+<a href="https://github.com/saha-likhon/Nokshi-Keyboard"><img src="https://github-stats-extended.vercel.app/api/pin/?username=saha-likhon&repo=Nokshi-Keyboard&theme=github_dark&hide_border=true&bg_color=000000&title_color=ffffff&text_color=888888&icon_color=ffffff" alt="Nokshi Keyboard" /></a>
+<a href="https://github.com/saha-likhon/Nabbo"><img src="https://github-stats-extended.vercel.app/api/pin/?username=saha-likhon&repo=Nabbo&theme=github_dark&hide_border=true&bg_color=000000&title_color=ffffff&text_color=888888&icon_color=ffffff" alt="Nabbo" /></a>
+<a href="https://github.com/saha-likhon/VEXON-MUSIC"><img src="https://github-stats-extended.vercel.app/api/pin/?username=saha-likhon&repo=VEXON-MUSIC&theme=github_dark&hide_border=true&bg_color=000000&title_color=ffffff&text_color=888888&icon_color=ffffff" alt="VEXON MUSIC" /></a>
 
 </div>
 
@@ -70,7 +70,7 @@ All of them are free and open source. No ads, no account, no tracking.
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=saha-likhon&show_icons=true&theme=github_dark&hide_border=true&bg_color=000000&title_color=ffffff&icon_color=ffffff&text_color=888888&count_private=true" alt="GitHub Stats" />
+<img src="https://github-stats-extended.vercel.app/api?username=saha-likhon&show_icons=true&theme=github_dark&hide_border=true&bg_color=000000&title_color=ffffff&icon_color=ffffff&text_color=888888&count_private=true" alt="GitHub Stats" />
 <img src="https://streak-stats.demolab.com/?user=saha-likhon&theme=dark&background=000000&border=1a1a1a&stroke=888888&ring=ffffff&fire=aaaaaa&currStreakLabel=ffffff&sideLabels=888888&dates=888888&currStreakNum=ffffff&sideNums=ffffff" alt="Streak Stats" />
 
 </div>
@@ -79,23 +79,7 @@ All of them are free and open source. No ads, no account, no tracking.
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=saha-likhon&layout=compact&theme=github_dark&hide_border=true&bg_color=000000&title_color=ffffff&text_color=888888&langs_count=10" alt="Top Languages" />
-
-</div>
-
-# 📈 Contribution Graph
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=saha-likhon&bg_color=000000&color=ffffff&line=888888&point=ffffff&area=true&area_color=1a1a1a&hide_border=true" alt="Activity Graph" width="100%" />
-
-</div>
-
-# 🏆 Trophies
-
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=saha-likhon&theme=darkhub&no-bg=true&no-frame=true&row=1&column=7&margin-w=8" alt="GitHub Trophies" />
+<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=saha-likhon&layout=compact&theme=github_dark&hide_border=true&bg_color=000000&title_color=ffffff&text_color=888888&langs_count=10" alt="Top Languages" />
 
 </div>
 
@@ -128,6 +112,5 @@ All of them are free and open source. No ads, no account, no tracking.
 
 *⭐ From [saha-likhon](https://github.com/saha-likhon) · Sherpur, Bangladesh*
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1a2e,100:0d1117&height=100&section=footer" width="100%" alt="" />
 
 </div>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0d1117"/>
+      <stop offset="1" stop-color="#1a1a2e"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="300" fill="url(#bg)"/>
+  <path d="M0,220 C200,160 350,280 600,230 C850,180 1000,270 1200,210 L1200,300 L0,300 Z" fill="#2f81f7" opacity="0.25"/>
+  <path d="M0,250 C250,200 400,300 650,260 C900,220 1050,290 1200,250 L1200,300 L0,300 Z" fill="#2f81f7" opacity="0.35"/>
+  <text x="600" y="120" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="54" font-weight="700" fill="#ffffff">Rakesh Saha Likhon</text>
+  <text x="600" y="170" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="21" fill="#aaaaaa">Student • Aspiring App and Web Developer • AI &amp; Technology Enthusiast</text>
+</svg>

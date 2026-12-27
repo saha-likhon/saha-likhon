@@ -20,7 +20,6 @@
 | --- | --- | --- |
 | **[Nokshi Keyboard](https://github.com/saha-likhon/Nokshi-Keyboard)** | Free Bangla keyboard — Avro phonetic, Jatiya, Probhat, Gboard বাংলা layouts, Banglish, glide typing, 160 themes, GIFs. No ads. | ✅ v4.1.0 live |
 | **[Nabbo](https://github.com/saha-likhon/Nabbo)** | Video and audio downloader — paste a link, pick a quality, download. 1,000+ websites, up to 2160p. | ✅ v0.2.4 Beta live |
-| **[VEXON MUSIC](https://github.com/saha-likhon/VEXON-MUSIC)** | Offline music player — playlists, lyrics, A–B loop, bookmarks, offline radio. No ads, no account. | ✅ v3.0.4 live |
 | **[Docpopo](https://docpopo.asf.run)** | 64 free browser tools — PDF, image, text and more. Files never leave your device. | ✅ Live |
 
 All of them are free and open source. No ads, no account, no tracking.
@@ -60,7 +59,6 @@ All of them are free and open source. No ads, no account, no tracking.
 
 <a href="https://github.com/saha-likhon/Nokshi-Keyboard"><img src="https://github-stats-extended.vercel.app/api/pin/?username=saha-likhon&repo=Nokshi-Keyboard&theme=github_dark&hide_border=true&bg_color=000000&title_color=ffffff&text_color=888888&icon_color=ffffff" alt="Nokshi Keyboard" /></a>
 <a href="https://github.com/saha-likhon/Nabbo"><img src="https://github-stats-extended.vercel.app/api/pin/?username=saha-likhon&repo=Nabbo&theme=github_dark&hide_border=true&bg_color=000000&title_color=ffffff&text_color=888888&icon_color=ffffff" alt="Nabbo" /></a>
-<a href="https://github.com/saha-likhon/VEXON-MUSIC"><img src="https://github-stats-extended.vercel.app/api/pin/?username=saha-likhon&repo=VEXON-MUSIC&theme=github_dark&hide_border=true&bg_color=000000&title_color=ffffff&text_color=888888&icon_color=ffffff" alt="VEXON MUSIC" /></a>
 
 </div>
 
@@ -102,7 +100,6 @@ All of them are free and open source. No ads, no account, no tracking.
 <a href="mailto:sahalikhon.official@gmail.com"><img src="https://img.shields.io/badge/Email-000000?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
 <a href="https://getnokshi.asf.run"><img src="https://img.shields.io/badge/Nokshi%20Keyboard-000000?style=flat-square&logo=android&logoColor=white" alt="Nokshi Keyboard" /></a>
 <a href="https://getnabbo.asf.run"><img src="https://img.shields.io/badge/Nabbo-000000?style=flat-square&logo=android&logoColor=white" alt="Nabbo" /></a>
-<a href="https://vexonmusic.asf.run"><img src="https://img.shields.io/badge/VEXON%20MUSIC-000000?style=flat-square&logo=android&logoColor=white" alt="VEXON MUSIC" /></a>
 
 </div>
 

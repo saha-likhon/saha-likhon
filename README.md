@@ -10,7 +10,7 @@
 
 | 🔭 **Currently** Solving real problems with small, free apps | 🌱 **Learning** Android · Kotlin · Web | 🤝 **Open To** App ideas · Feedback · Collaboration |
 | --- | --- | --- |
-| 🎓 **Studies** Class 12, Science · HSC 2027 | 📍 **Based In** Sherpur, Bangladesh | 🌐 **Portfolio** [sahalikhon.is-a.dev](https://sahalikhon.is-a.dev) |
+| 🎓 **Studies** HSC 2027 | 📍 **Based In** Bangladesh | 🌐 **Portfolio** [sahalikhon.is-a.dev](https://sahalikhon.is-a.dev) |
 
 ---
 

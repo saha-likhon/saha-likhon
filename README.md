@@ -103,7 +103,7 @@ All of them are free and open source. No ads, no account, no tracking.
 <a href="https://getnokshi.asf.run"><img src="https://img.shields.io/badge/Nokshi%20Keyboard-000000?style=flat-square&logo=android&logoColor=white" alt="Nokshi Keyboard" /></a>
 <a href="https://getnabbo.asf.run"><img src="https://img.shields.io/badge/Nabbo-000000?style=flat-square&logo=android&logoColor=white" alt="Nabbo" /></a>
 <a href="https://astvionstore.vercel.app"><img src="https://img.shields.io/badge/Astvion%20Store-000000?style=flat-square&logo=android&logoColor=white" alt="Astvion Store" /></a>
-<a href="https://saha-likhon.github.io/shirabe/"><img src="https://img.shields.io/badge/Shirabe-000000?style=flat-square&logo=android&logoColor=white" alt="Shirabe" /></a>
+<a href="https://getshirabe.asf.run/"><img src="https://img.shields.io/badge/Shirabe-000000?style=flat-square&logo=android&logoColor=white" alt="Shirabe" /></a>
 
 </div>
 

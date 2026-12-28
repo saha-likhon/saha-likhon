@@ -18,8 +18,10 @@
 
 | Project | What it is | Status |
 | --- | --- | --- |
-| **[Nokshi Keyboard](https://github.com/saha-likhon/Nokshi-Keyboard)** | Free Bangla keyboard — Avro phonetic, Jatiya, Probhat, Gboard বাংলা layouts, Banglish, glide typing, 160 themes, GIFs. No ads. | ✅ v4.1.0 live |
-| **[Nabbo](https://github.com/saha-likhon/Nabbo)** | Video and audio downloader — paste a link, pick a quality, download. 1,000+ websites, up to 2160p. | ✅ v0.2.4 Beta live |
+| **[Nokshi Keyboard](https://github.com/saha-likhon/Nokshi-Keyboard)** | Free Bangla keyboard — Avro, Jatiya, Probhat, glide typing, 163 themes, GIFs. No ads. | ✅ v4.2.0 live |
+| **[Nabbo](https://github.com/saha-likhon/Nabbo)** | Video and audio downloader — paste a link, pick a quality, download. 1,000+ websites, up to 2160p. | ✅ v0.3.0 Beta live |
+| **[Astvion Store](https://github.com/saha-likhon/Astvion-Store)** | Free, open-source alternative Android app store — 1,056 apps, direct from developers. No account, no ads. | ✅ v0.1.1 live |
+| **[Shirabe](https://github.com/saha-likhon/shirabe)** | Free, open-source music player — online + offline, synced lyrics, equalizer. No ads, no personal tracking. | ✅ v1.0.0 live | 
 | **[Docpopo](https://docpopo.asf.run)** | 64 free browser tools — PDF, image, text and more. Files never leave your device. | ✅ Live |
 
 All of them are free and open source. No ads, no account, no tracking.
@@ -100,6 +102,8 @@ All of them are free and open source. No ads, no account, no tracking.
 <a href="mailto:sahalikhon.official@gmail.com"><img src="https://img.shields.io/badge/Email-000000?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
 <a href="https://getnokshi.asf.run"><img src="https://img.shields.io/badge/Nokshi%20Keyboard-000000?style=flat-square&logo=android&logoColor=white" alt="Nokshi Keyboard" /></a>
 <a href="https://getnabbo.asf.run"><img src="https://img.shields.io/badge/Nabbo-000000?style=flat-square&logo=android&logoColor=white" alt="Nabbo" /></a>
+<a href="https://astvionstore.vercel.app"><img src="https://img.shields.io/badge/Astvion%20Store-000000?style=flat-square&logo=android&logoColor=white" alt="Astvion Store" /></a>
+<a href="https://saha-likhon.github.io/shirabe/"><img src="https://img.shields.io/badge/Shirabe-000000?style=flat-square&logo=android&logoColor=white" alt="Shirabe" /></a>
 
 </div>
 

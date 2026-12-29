@@ -19,8 +19,8 @@
 | Project | What it is | Status |
 | --- | --- | --- |
 | **[Nokshi Keyboard](https://github.com/saha-likhon/Nokshi-Keyboard)** | Free Bangla keyboard — Avro, Jatiya, Probhat, glide typing, 163 themes, GIFs. No ads. | ✅ v4.2.0 live |
-| **[Nabbo](https://github.com/saha-likhon/Nabbo)** | Video and audio downloader — paste a link, pick a quality, download. 1,000+ websites, up to 2160p. | ✅ v0.3.0 Beta live |
-| **[Astvion Store](https://github.com/saha-likhon/Astvion-Store)** | Free, open-source alternative Android app store — 1,056 apps, direct from developers. No account, no ads. | ✅ v0.1.1 live |
+| **[Nabbo](https://github.com/saha-likhon/Nabbo)** | Video and audio downloader — paste a link, pick a quality, download. 1,000+ websites, up to 2160p. | ✅ v1.0.0 Stable live |
+| **[Astvion Store](https://github.com/saha-likhon/Astvion-Store)** | Free, open-source alternative Android app store — 1,056 apps, direct from developers. No account, no ads. | ✅ v0.1.2 live |
 | **[Shirabe](https://github.com/saha-likhon/shirabe)** | Free, open-source music player — online + offline, synced lyrics, equalizer. No ads, no personal tracking. | ✅ v1.0.0 live | 
 | **[Docpopo](https://docpopo.asf.run)** | 64 free browser tools — PDF, image, text and more. Files never leave your device. | ✅ Live |
 
